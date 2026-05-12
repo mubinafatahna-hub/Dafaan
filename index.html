@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul Situs Web yang muncul di tab browser -->
+    <title>dafaan | Toko Fashion Elegan</title>
+    
+    <!-- Menghubungkan ke file CSS untuk mengatur warna, tata letak, dan gaya -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Mengambil font 'Playfair Display' untuk judul dan 'Poppins' untuk teks biasa dari Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Mengambil ikon (seperti ikon keranjang, menu, WhatsApp) dari FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- PENGUMUMAN PALING ATAS (Announcement Bar) -->
+    <div class="announcement-bar">
+        <p>Gratis Ongkir ke seluruh Indonesia untuk pembelian di atas Rp 500.000!</p>
+    </div>
+
+    <!-- BAGIAN KEPALA (HEADER & NAVIGASI) -->
+    <header class="navbar">
+        <!-- Logo Toko -->
+        <div class="logo">
+            <a href="index.html">dafaan.</a>
+        </div>
+
+        <!-- Menu Navigasi (Tautan Halaman) -->
+        <nav class="nav-links">
+            <a href="#beranda">Beranda</a>
+            <a href="#kategori">Kategori</a>
+            <a href="#produk">Produk Terbaru</a>
+            <a href="#tentang">Tentang Kami</a>
+        </nav>
+
+        <!-- Ikon Sebelah Kanan (Keranjang & Menu HP) -->
+        <div class="nav-icons">
+            <a href="#" class="icon"><i class="fas fa-shopping-bag"></i></a>
+            <!-- Tombol ini hanya muncul di HP -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- SPANDUK UTAMA (HERO SECTION) -->
+    <!-- Bagian ini menampilkan gambar besar pertama saat web dibuka -->
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <h1>Gaya Elegan untuk Setiap Kesempatan</h1>
+            <p>Temukan koleksi tas, dompet, dan baju eksklusif kami dengan kualitas premium.</p>
+            <a href="#produk" class="btn btn-primary">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <!-- BAGIAN KATEGORI (GALLERY SECTION) -->
+    <section id="kategori" class="categories">
+        <h2 class="section-title">Kategori Pilihan</h2>
+        <div class="category-grid">
+            
+            <!-- Kategori 1: Tas -->
+            <div class="category-card">
+                <!-- Anda bisa mengganti link gambar (src) dengan gambar produk asli Anda nanti -->
+                <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tas Wanita">
+                <div class="category-overlay">
+                    <h3>Tas Wanita</h3>
+                </div>
+            </div>
+
+            <!-- Kategori 2: Dompet -->
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dompet Elegan">
+                <div class="category-overlay">
+                    <h3>Dompet</h3>
+                </div>
+            </div>
+
+            <!-- Kategori 3: Baju -->
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1550639525-c97d455acf70?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Baju Pria dan Wanita">
+                <div class="category-overlay">
+                    <h3>Baju Fashion</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BAGIAN PRODUK TERBARU (PRODUCT GRID) -->
+    <section id="produk" class="products">
+        <h2 class="section-title">Koleksi Terbaru</h2>
+        <div class="product-grid">
+
+            <!-- Produk 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tas Navy Elegan">
+                <div class="product-info">
+                    <h4>Tas Navy Classic</h4>
+                    <p class="price">Rp 350.000</p>
+                    <a href="https://wa.me/6281234567890?text=Halo%20dafaan,%20saya%20tertarik%20dengan%20Tas%20Navy%20Classic" class="btn btn-outline" target="_blank">Beli via WA</a>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1559563458-527698bf5295?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dompet Emas">
+                <div class="product-info">
+                    <h4>Dompet Gold Premium</h4>
+                    <p class="price">Rp 150.000</p>
+                    <!-- Tautan ke WhatsApp otomatis (Ganti 6281234567890 dengan nomor WA Anda) -->
+                    <a href="https://wa.me/6281234567890?text=Halo%20dafaan,%20saya%20tertarik%20dengan%20Dompet%20Gold%20Premium" class="btn btn-outline" target="_blank">Beli via WA</a>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596755094514-f87e32f85e98?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Kemeja Putih">
+                <div class="product-info">
+                    <h4>Kemeja White Silk</h4>
+                    <p class="price">Rp 250.000</p>
+                    <a href="https://wa.me/6281234567890?text=Halo%20dafaan,%20saya%20tertarik%20dengan%20Kemeja%20White%20Silk" class="btn btn-outline" target="_blank">Beli via WA</a>
+                </div>
+            </div>
+
+            <!-- Produk 4 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tas Tote Navy">
+                <div class="product-info">
+                    <h4>Tote Bag Navy Gold</h4>
+                    <p class="price">Rp 280.000</p>
+                    <a href="https://wa.me/6281234567890?text=Halo%20dafaan,%20saya%20tertarik%20dengan%20Tote%20Bag%20Navy%20Gold" class="btn btn-outline" target="_blank">Beli via WA</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BAGIAN TENTANG KAMI (IMAGE WITH TEXT) -->
+    <section id="tentang" class="about">
+        <div class="about-content">
+            <h2 class="section-title">Selamat Datang di dafaan.</h2>
+            <p><strong>dafaan</strong> adalah merek fashion lokal yang berdedikasi untuk memberikan kualitas dan desain yang tak lekang oleh waktu. Dengan perpaduan warna biru navy yang kuat, sentuhan emas yang mewah, dan putih yang suci, kami menghadirkan koleksi tas, dompet, dan pakaian yang siap menemani setiap langkah elegan Anda.</p>
+        </div>
+    </section>
+
+    <!-- BAGIAN KAKI (FOOTER) -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>dafaan.</h2>
+                <p>Elegansi dalam setiap detail.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Tautan Cepat</h3>
+                <a href="#beranda">Beranda</a>
+                <a href="#kategori">Kategori</a>
+                <a href="#produk">Produk</a>
+            </div>
+            <div class="footer-social">
+                <h3>Ikuti Kami</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 dafaan Store. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- TOMBOL CHAT WHATSAPP MENGAMBANG (API CHAT AUTOMATIS) -->
+    <!-- Tombol ini akan selalu ada di pojok kanan bawah -->
+    <a href="https://wa.me/6281234567890?text=Halo%20dafaan,%20saya%20mau%20bertanya%20tentang%20produk" class="floating-wa" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Menghubungkan ke file JavaScript untuk fitur interaktif -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+/* =========================================
+   VARIABEL WARNA UTAMA
+   Ini adalah tempat Anda mengatur warna tema.
+   Jika Anda ingin mengubah warna toko Anda nanti,
+   cukup ubah kode warna di bagian ini saja.
+   ========================================= */
+:root {
+    --warna-navy: #0b1c3c; /* Warna biru gelap / Navy */
+    --warna-emas: #d4af37; /* Warna emas elegan */
+    --warna-putih: #ffffff; /* Warna putih bersih */
+    --warna-latar: #f9f9fa; /* Warna latar belakang abu-abu sangat muda */
+    --teks-gelap: #333333; /* Warna untuk teks paragraf agar mudah dibaca */
+    --teks-terang: #ffffff; /* Warna teks di atas latar gelap */
+}
+
+/* =========================================
+   PENGATURAN DASAR (RESET)
+   Menghapus jarak bawaan browser agar rapi
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; /* Membuat efek gulir mulus saat menu diklik */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--warna-latar);
+    color: var(--teks-gelap);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif; /* Font elegan untuk judul */
+    color: var(--warna-navy);
+}
+
+a {
+    text-decoration: none; /* Menghilangkan garis bawah pada tautan */
+    color: inherit;
+}
+
+/* =========================================
+   PENGUMUMAN PALING ATAS (Announcement Bar)
+   ========================================= */
+.announcement-bar {
+    background-color: var(--warna-navy);
+    color: var(--teks-terang);
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+/* =========================================
+   HEADER & NAVIGASI (Menu Atas)
+   ========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: var(--warna-putih);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Memberi bayangan halus di bawah menu */
+    position: sticky; /* Membuat menu tetap di atas saat digulir */
+    top: 0;
+    z-index: 1000;
+}
+
+.logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--warna-navy);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px; /* Jarak antar menu */
+}
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s; /* Efek transisi warna */
+}
+
+.nav-links a:hover {
+    color: var(--warna-emas); /* Menu berubah emas saat disentuh kursor */
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    color: var(--warna-navy);
+}
+
+.mobile-menu-btn {
+    display: none; /* Disembunyikan di komputer, akan muncul di HP */
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--warna-navy);
+    cursor: pointer;
+}
+
+/* =========================================
+   SPANDUK UTAMA (Hero Section)
+   ========================================= */
+.hero {
+    height: 80vh; /* Tinggi spanduk adalah 80% layar */
+    background-image: linear-gradient(rgba(11, 28, 60, 0.7), rgba(11, 28, 60, 0.7)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--warna-putih);
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    color: var(--warna-emas);
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Tombol Utama */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--warna-emas);
+    color: var(--warna-navy);
+    border: 2px solid var(--warna-emas);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--warna-emas);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--warna-navy);
+    border: 1px solid var(--warna-navy);
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+.btn-outline:hover {
+    background-color: var(--warna-navy);
+    color: var(--warna-putih);
+}
+
+/* =========================================
+   BAGIAN UMUM (Kategori, Produk, Tentang)
+   ========================================= */
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: var(--warna-navy);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--warna-emas);
+    margin: 10px auto 0;
+}
+
+.categories, .products, .about {
+    padding: 80px 5%;
+}
+
+/* =========================================
+   GALERI KATEGORI
+   ========================================= */
+.category-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.category-card {
+    position: relative;
+    width: 33.333%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.1); /* Gambar membesar saat disentuh */
+}
+
+.category-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(11, 28, 60, 0.9));
+    color: var(--warna-putih);
+    text-align: center;
+}
+
+.category-overlay h3 {
+    color: var(--warna-emas);
+    font-size: 24px;
+}
+
+/* =========================================
+   PRODUK TERBARU
+   ========================================= */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: var(--warna-putih);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-10px); /* Produk sedikit terangkat saat disentuh */
+}
+
+.product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.product-info .price {
+    color: var(--warna-emas);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   TENTANG KAMI
+   ========================================= */
+.about {
+    background-color: var(--warna-putih);
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   FOOTER (Kaki Halaman)
+   ========================================= */
+.footer {
+    background-color: var(--warna-navy);
+    color: var(--warna-putih);
+    padding: 60px 5% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-brand h2 {
+    color: var(--warna-emas);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.footer-links h3, .footer-social h3 {
+    color: var(--warna-emas);
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 10px;
+    color: #ccc;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--warna-emas);
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255,255,255,0.1);
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: var(--warna-emas);
+    color: var(--warna-navy);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+    color: #999;
+}
+
+/* =========================================
+   TOMBOL CHAT WHATSAPP (Mengambang)
+   ========================================= */
+.floating-wa {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366; /* Warna khas WhatsApp */
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 60px;
+    font-size: 35px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 9999; /* Selalu di paling atas (tidak tertutup gambar lain) */
+    transition: transform 0.3s;
+}
+
+.floating-wa:hover {
+    transform: scale(1.1); /* Membesar saat disentuh */
+}
+
+/* =========================================
+   RESPONSIF UNTUK HANDPHONE (Layar Kecil)
+   Kode di bawah ini HANYA aktif jika situs dibuka di HP
+   ========================================= */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Sembunyikan menu mendatar */
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--warna-putih);
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-links.active {
+        display: flex; /* Munculkan menu jika tombol diklik (diatur di Javascript) */
+    }
+
+    .mobile-menu-btn {
+        display: block; /* Munculkan tombol garis tiga di HP */
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .category-grid {
+        flex-direction: column; /* Gambar kategori jadi ke bawah, bukan menyamping */
+    }
+
+    .category-card {
+        width: 100%;
+        height: 300px;
+    }
+}
